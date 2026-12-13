@@ -1,9 +1,9 @@
 {
-  "versao": "1.6.2",
+  "versao": "1.6.3",
   "data": "2026-12-13",
-  "novidades": "Fundo novo, transicoes polidas, ficha estilo Steam, Favoritos fora, pastas limpas, icone novo HD.",
+  "novidades": "Fundo em grade, menu destravado, ficha estilo Steam, pasta de save, botoes refeitos, capas 3 formatos, hover previa, grade/lista.",
   "link": "https://github.com/Kawanwn/DockHub",
-  "download": "https://muse.ai/files/1542332368955072/1167421679368827/w2d9n023s80gfzxeffkne3xq/Instalar-DockHub.exe",
-  "sha256": "767ae4d04573a5d500dcf18900a9c3bc7c045354072ba6e7ccc9ad7698de503b",
-  "tamanho": 81843533
+  "download": "https://muse.ai/files/1542332368955072/1503148091919264/8a3ugx5gi2kymzrsrh96mhnx/Instalar-DockHub.exe",
+  "sha256": "c28df1e197ad66340e2b9764482f089224fed8c824e0acbec1107ce6aea5a807",
+  "tamanho": 81946957
 }
