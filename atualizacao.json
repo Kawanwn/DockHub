@@ -1,9 +1,9 @@
 {
-  "versao": "1.7.2",
+  "versao": "1.7.3",
   "data": "2026-12-13",
-  "novidades": "Verifica atualizacoes ao abrir, atalho corrigido.",
+  "novidades": "Fundo neutro, abas na ficha, revisao de erros.",
   "link": "https://github.com/Kawanwn/DockHub",
-  "download": "https://muse.ai/files/1542332368955072/2621110498353064/2lmfvj3fqc3tchzix4ttjr73/Instalar-DockHub.exe",
-  "sha256": "5ed5199e7e71f5c7ed80c7a93b3835c3ca53a307d9eab8422d167c9018e01946",
-  "tamanho": 95588722
+  "download": "https://muse.ai/files/1542332368955072/1526962582830711/dygd1kyrpcy39i1cp9gmujei/Instalar-DockHub.exe",
+  "sha256": "e232c763a18bf7ad564306e4584f69171ae3575a47381bcbc3622921bd50887f",
+  "tamanho": 95613810
 }
