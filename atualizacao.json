@@ -1,9 +1,9 @@
 {
-  "versao": "1.6.9",
+  "versao": "1.7.1",
   "data": "2026-12-13",
-  "novidades": "Opcoes modernas, aba Backups, biblioteca limpa.",
+  "novidades": "Ficha separada, backups com saude, icone novo.",
   "link": "https://github.com/Kawanwn/DockHub",
-  "download": "https://muse.ai/files/1542332368955072/40685182404460984/2c12zkk8lt7l9pcmo4mv1qy9/Instalar-DockHub.exe",
-  "sha256": "27911702955bd6faece0968ffd747e6c5df21bdce1f3afa6c19407d33e990c06",
-  "tamanho": 95880562
+  "download": "https://muse.ai/files/1542332368955072/2392270921574694/a1zr2vjubyg4kyy8edz1vkhb/Instalar-DockHub.exe",
+  "sha256": "dc5390d0f9b765ddd62b4d9175382d390bf4cdba83191a56ef4d16f51b170710",
+  "tamanho": 95577458
 }
