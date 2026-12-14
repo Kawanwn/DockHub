@@ -1,9 +1,9 @@
 {
   "data": "2026-12-14",
-  "download": "https://github.com/Kawanwn/DockHub/releases/download/v1.9.6/Instalar-DockHub-1.9.6.exe",
-  "link": "https://github.com/Kawanwn/DockHub/releases/tag/v1.9.6",
-  "novidades": "Ficha com faixa única, Copiar log nas Opções, capas com respiro e bandeja dormindo enquanto joga.",
-  "sha256": "6738044dc7ac7bc863050498708ee2bd3c308d27c36f6f9fb8edc8858c511264",
-  "tamanho": 96028530,
-  "versao": "1.9.6"
+  "download": "https://github.com/Kawanwn/DockHub/releases/download/v1.9.7/Instalar-DockHub-1.9.7.exe",
+  "link": "https://github.com/Kawanwn/DockHub/releases/tag/v1.9.7",
+  "novidades": "Avalonia 12.2.1, checksum no download de recomp, backups por jogo configurável e escrita atômica.",
+  "sha256": "0908a8f972567f0f7da351cbfd2d4b16fd99002667218ba6fbc67260ae03f84a",
+  "tamanho": 103291250,
+  "versao": "1.9.7"
 }
