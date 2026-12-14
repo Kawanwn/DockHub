@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.4",
   "data": "2026-12-14",
-  "novidades": "Biblioteca, Meu PC e Backups mais limpos.",
-  "link": "https://github.com/Kawanwn/DockHub",
-  "download": "https://muse.ai/files/1542332368955072/1856103148860798/xq39u3g9an8jv5lbnjev3aft/Instalar-DockHub.exe",
-  "sha256": "99576470c250d49fd38a369724c1861ec2f9ed31bcd98fc8d62dcc853b71541a",
-  "tamanho": 95993202
+  "download": "https://github.com/Kawanwn/DockHub/releases/download/v1.9.5/Instalar-DockHub-1.9.5.exe",
+  "link": "https://github.com/Kawanwn/DockHub/releases/tag/v1.9.5",
+  "novidades": "Log de novidades nas Opções, clock da CPU/GPU no Meu PC e telas mais limpas.",
+  "sha256": "3c028a4dd6525c3d5b21f13aab3164982dc4327a76d9cb5f58fab86187b15745",
+  "tamanho": 96020850,
+  "versao": "1.9.5"
 }
