@@ -1,9 +1,9 @@
 {
-  "versao": "1.7.5",
+  "versao": "1.8.0",
   "data": "2026-12-13",
-  "novidades": "Fechar pra bandeja, atalho e versoes corrigidos.",
+  "novidades": "Auditoria total, backup e update seguros.",
   "link": "https://github.com/Kawanwn/DockHub",
-  "download": "https://muse.ai/files/1542332368955072/1502802915125683/42mrrsh3ilvlyto1o9xc24e9/Instalar-DockHub.exe",
-  "sha256": "c9ef22fc7547e959d18d2925e125ee8eb833b43c86b423eac13dce7735194220",
-  "tamanho": 95653746
+  "download": "https://muse.ai/files/1542332368955072/2138930016804248/8a2a6jl6yi5medb8qtovlpwa/Instalar-DockHub.exe",
+  "sha256": "6e8a1e14e642f4f3158a88d8dbd6847755be1e6f5e302db08400420ae7b88516",
+  "tamanho": 95739250
 }
