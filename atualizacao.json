@@ -1,9 +1,9 @@
 {
-  "versao": "1.8.0",
+  "versao": "1.8.1",
   "data": "2026-12-13",
-  "novidades": "Auditoria total, backup e update seguros.",
+  "novidades": "Longshot ligado e tamanho certo.",
   "link": "https://github.com/Kawanwn/DockHub",
-  "download": "https://muse.ai/files/1542332368955072/2138930016804248/8a2a6jl6yi5medb8qtovlpwa/Instalar-DockHub.exe",
-  "sha256": "6e8a1e14e642f4f3158a88d8dbd6847755be1e6f5e302db08400420ae7b88516",
-  "tamanho": 95739250
+  "download": "https://muse.ai/files/1542332368955072/1505190535014210/ljggatx78vhjzigmya6s2qpq/Instalar-DockHub.exe",
+  "sha256": "a70202e35280f9bbd175fcc60c90ee907dd9654dbf0b10bb1e74a12eeeaebc1b",
+  "tamanho": 95746418
 }
