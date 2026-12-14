@@ -1,9 +1,9 @@
 {
-  "versao": "1.9.1",
+  "versao": "1.9.2",
   "data": "2026-12-13",
-  "novidades": "Icone novo e varredura completa.",
-  "link": "https://github.com/Kawanwn/DockHub",
-  "download": "https://muse.ai/files/1542332368955072/1890663272089372/qtpx2mx5wbw8xt8wz10me744/Instalar-DockHub.exe",
-  "sha256": "803572235cd689037cc976ed20530e97fb40af415c451c40eb3182b3494734ed",
-  "tamanho": 95745394
+  "novidades": "Downloads, Steam e animacoes suaves.",
+  "link": "https://github.com/Kawanwn/DockHub/releases/tag/v1.9.2",
+  "download": "https://github.com/Kawanwn/DockHub/releases/download/v1.9.2/Instalar-DockHub-1.9.2.exe",
+  "sha256": "beb570ae86fd4446a215d1fe99a0d66dad3aac34e80c523a4f0b73393fccca3e",
+  "tamanho": 105310578
 }
