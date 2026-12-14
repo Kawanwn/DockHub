@@ -1,9 +1,9 @@
 {
   "data": "2026-12-14",
-  "download": "https://github.com/Kawanwn/DockHub/releases/download/v1.9.5/Instalar-DockHub-1.9.5.exe",
-  "link": "https://github.com/Kawanwn/DockHub/releases/tag/v1.9.5",
-  "novidades": "Log de novidades nas Opções, clock da CPU/GPU no Meu PC e telas mais limpas.",
-  "sha256": "3c028a4dd6525c3d5b21f13aab3164982dc4327a76d9cb5f58fab86187b15745",
-  "tamanho": 96020850,
-  "versao": "1.9.5"
+  "download": "https://github.com/Kawanwn/DockHub/releases/download/v1.9.6/Instalar-DockHub-1.9.6.exe",
+  "link": "https://github.com/Kawanwn/DockHub/releases/tag/v1.9.6",
+  "novidades": "Ficha com faixa única, Copiar log nas Opções, capas com respiro e bandeja dormindo enquanto joga.",
+  "sha256": "6738044dc7ac7bc863050498708ee2bd3c308d27c36f6f9fb8edc8858c511264",
+  "tamanho": 96028530,
+  "versao": "1.9.6"
 }
