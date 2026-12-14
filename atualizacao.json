@@ -1,9 +1,9 @@
 {
   "data": "2026-12-14",
-  "download": "https://github.com/Kawanwn/DockHub/releases/download/v1.9.7/Instalar-DockHub-1.9.7.exe",
-  "link": "https://github.com/Kawanwn/DockHub/releases/tag/v1.9.7",
-  "novidades": "Avalonia 12.2.1, checksum no download de recomp, backups por jogo configurável e escrita atômica.",
-  "sha256": "0908a8f972567f0f7da351cbfd2d4b16fd99002667218ba6fbc67260ae03f84a",
-  "tamanho": 103291250,
-  "versao": "1.9.7"
+  "download": "https://github.com/Kawanwn/DockHub/releases/download/v1.9.8/Instalar-DockHub-1.9.8.exe",
+  "link": "https://github.com/Kawanwn/DockHub/releases/tag/v1.9.8",
+  "novidades": "Meu PC sem uso ao vivo, Download sem nome do recomp, Backups e Opções mais limpos e Biblioteca sem ordenação por nome.",
+  "sha256": "b2622dc5e250dd63411ed23dcd3cf490132472c8b83baf5af0763e854d8398e3",
+  "tamanho": 103265138,
+  "versao": "1.9.8"
 }
