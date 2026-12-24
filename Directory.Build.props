@@ -1,0 +1,15 @@
+<Project>
+  <!-- FONTE ÚNICA da versão do DockHub (app + instalador + manifesto).
+       Pra fechar versão nova, mudar SÓ DockHubVersion aqui e somar a
+       entrada no topo do DockHubChangelog (o selftest confere que os
+       dois batem). Version/FileVersion/AssemblyVersion derivam daqui;
+       o app.manifest é gerado no build a partir daqui. -->
+  <PropertyGroup>
+    <DockHubVersion>1.9.45</DockHubVersion>
+    <Version>$(DockHubVersion)</Version>
+    <FileVersion>$(DockHubVersion).0</FileVersion>
+    <AssemblyVersion>$(DockHubVersion).0</AssemblyVersion>
+    <InformationalVersion>$(DockHubVersion)</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+</Project>

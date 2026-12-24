@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>DockHub</AssemblyName>
+    <Product>DockHub</Product>
+    <!-- Versão: fonte única em Directory.Build.props -->
+    <Description>DockHub — biblioteca pessoal de recomps e apps: jogar, backup de save e aviso de atualização. Nenhum conteúdo de jogo incluído.</Description>
+    <Company>Kawan</Company>
+    <Authors>Kawan</Authors>
+    <Copyright>Copyright © 2026 Kawan. Sem conteúdo de jogo: os recomps e saves são do usuário.</Copyright>
+    <AssemblyTitle>DockHub</AssemblyTitle>
+    <NeutralLanguage>pt-BR</NeutralLanguage>
+    <RootNamespace>DockHub</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\icone.ico</ApplicationIcon>
+      <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <PublishTrimmed>false</PublishTrimmed>
+    <PublishReadyToRun>true</PublishReadyToRun>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <DebugType>none</DebugType>
+    <!-- Preparação Avalonia 12: bindings compilados por padrão (UI é code-only hoje; vale pra XAML futuro) -->
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    </PropertyGroup>
+  <ItemGroup>
+    <RuntimeHostConfigurationOption Include="System.GC.ConserveMemory" Value="5" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.1" />
+    <AvaloniaResource Include="Assets\*.jpg" />
+    <AvaloniaResource Include="Assets\icone.png" />
+    <AvaloniaResource Include="Assets\icone-bandeja.png" />
+    <AvaloniaResource Include="Assets\icone.ico" />
+    <AvaloniaResource Include="Assets\app-*.png" />
+    <AvaloniaResource Include="Assets\pc-*.png" />
+  </ItemGroup>
+  <ItemGroup><Compile Remove="Instalador\**\*.cs" /><None Remove="Instalador\**\*" /></ItemGroup>
+  <!-- app.manifest gerado da fonte única de versão (Directory.Build.props):
+       nunca mais assemblyIdentity defasado à mão. -->
+  <Target Name="GerarAppManifest" BeforeTargets="BeforeBuild">
+    <WriteLinesToFile File="$(MSBuildProjectDirectory)\app.manifest" Overwrite="true" WriteOnlyWhenDifferent="true"
+      Lines="&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;;&lt;assembly manifestVersion=&quot;1.0&quot; xmlns=&quot;urn:schemas-microsoft-com:asm.v1&quot;&gt;;  &lt;assemblyIdentity version=&quot;$(DockHubVersion).0&quot; name=&quot;DockHub&quot;/&gt;;  &lt;compatibility xmlns=&quot;urn:schemas-microsoft-com:compatibility.v1&quot;&gt;&lt;application&gt;&lt;supportedOS Id=&quot;{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}&quot;/&gt;&lt;/application&gt;&lt;/compatibility&gt;;  &lt;application xmlns=&quot;urn:schemas-microsoft-com:asm.v3&quot;&gt;;    &lt;windowsSettings&gt;;      &lt;longPathAware xmlns=&quot;http://schemas.microsoft.com/SMI/2016/WindowsSettings&quot;&gt;true&lt;/longPathAware&gt;;    &lt;/windowsSettings&gt;;  &lt;/application&gt;;&lt;/assembly&gt;" />
+  </Target>
+  <!-- .pdb nativos (Skia/HarfBuzz) mortos no publish: fora do pacote. -->
+  <Target Name="RemoverPdbMortos" AfterTargets="Publish">
+    <Delete Files="$(PublishDir)libHarfBuzzSharp.pdb;$(PublishDir)libSkiaSharp.pdb" />
+  </Target>
+</Project>
